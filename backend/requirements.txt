@@ -1,0 +1,13 @@
+gymnasium
+stable-baselines3
+fastapi
+uvicorn
+numpy
+pandas
+scikit-learn
+matplotlib
+streamlit
+transformers
+torch
+openpyxl
+pydeck
